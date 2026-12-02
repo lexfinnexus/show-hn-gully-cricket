@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "128c690bd7a6f5a8026961c904ff44e890d963423c23525b0948b6955c3b944c",
+  "titulo": "Show HN: Gully Cricket",
+  "slug": "show-hn-gully-cricket",
+  "repo": "https://github.com/lexfinnexus/show-hn-gully-cricket",
+  "fecha": "2026-12-02T14:50:08.631301+00:00",
+  "archivos": {
+    "README.md": "22027df87789e6f3bd907d3a023ee2c4e51397f4a016feb63a13a1b903a3fe37",
+    "INFORME_PRELIMINAR.md": "d1e723350fc39a716b0594e93d7e221871b886b3d8e02169dad61cc876ba78a7",
+    "INFORME_LEGAL.md": "1bb86730c6dcb2a687d5b752197bb4aaa2fe4d1fdabe69a90d7b8b2df33bb52b",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "c7b551e53cb6cb97fee218ee6af5467bba644401e27054f48187f2ab83be44ec"
+  }
+}
